@@ -1,0 +1,6 @@
+{
+  "name": "초등 AI 디지털 콘텐츠 추천 엔진",
+  "description": "초등학생이 좋아하는 디지털 콘텐츠를 입력하면 AI가 맞춤법 교정, 객관적인 설명, 교육적 가치 분석 및 관련 시각 이미지를 풍성하게 생성해 주는 수업용 도구입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
